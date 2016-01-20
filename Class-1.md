@@ -2,7 +2,7 @@ Course material is contained in the [Lecture notes](https://github.com/paljenczy
 
 ### Homework
 
-1. Install Anaconda on your own machine. Download the one suitable for your system [here](https://www.continuum.io/downloads).
+1. Install Anaconda on your own machine. Download the one suitable for your system [here](https://www.continuum.io/downloads), choose Python 3.
 2. Launch Jupyter Notebook using the command line
 
 * on Windows, open PowerShell
