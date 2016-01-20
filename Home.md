@@ -3,7 +3,7 @@
 - Instructor: Jenő Pál
 - Economics Department, Central European University, Winter 2016
 - Course level: MA
-- 1 Credits (2 ECTS Credits)
+- 1 Credit (2 ECTS Credits)
 - Jan-Feb 2016, Blue Lab
 
 ## Course Description
