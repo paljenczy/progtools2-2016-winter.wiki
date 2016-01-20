@@ -1,6 +1,6 @@
 # Programming Tools 2
 
-- Instructor: Jenő Pál
+- Instructor: Jenő Pál (jeno.pal@gmail.com)
 - Economics Department, Central European University, Winter 2016
 - Course level: MA
 - 1 Credit (2 ECTS Credits)
