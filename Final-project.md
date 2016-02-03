@@ -3,6 +3,12 @@
 * format of submission: a self-contained folder (having a code, data and output subfolder), shared through Dropbox, Google Drive or a zipped folder in email. Please use my **paljenczy@gmail.com** address to share your work.
 * **Deadline: February 18th, 12:00 (noon)**
     - Late submissions are penalized by subtracting 20% from the total points each hour after the deadline. That is, handing in a project that scores 86% at 12:30 will result in a final score of 66%. Handing in the same project at 13:30 will mean a score of 46%.
+* Consultation sessions
+  * come with specific questions, describe what you've tried and what did not work
+  * 8-10 AM February 10th, FT 808
+  * 8-10 AM February 16th, FT 908
+* after submitting the work, I will meet individually with all of you for approx. 5 minutes to discuss your code and give feedback. The date of this session will be determined later.
+* I encourage you to get help from your colleagues, **however, mindless copying of each other's work will result in an F grade**.
 
 # Part 1: Scraping NBA data with Python
 
