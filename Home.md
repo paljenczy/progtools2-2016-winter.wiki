@@ -27,7 +27,8 @@ By the end of this course, students will be able to:
 - **Mini-quizzes** (0% of the final grade):  For self-assessment and recalling important concepts from previous classes, mini-quizzes will be offered at the beginning of classes.
 
 - **Final project** (100% of the final grade).  The final project will consist of data collection and basic data analysis using the tools and principles learned during the class. Details of the project will be discussed in class.
-    - **Deadline: announced later, approximately 2 weeks after final class**
+    - **Deadline: February 18th, 12:00 (noon)**
+
     - Late submissions are penalized by subtracting 20% from the total points each hour after the deadline. That is, handing in a project that scores 86% at 7:30 PM will result in a final score of 66%. Handing in the same project at 8:30 PM will mean a score of 46%.
 
 ## Course Schedule
