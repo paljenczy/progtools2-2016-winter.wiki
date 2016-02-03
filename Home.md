@@ -40,7 +40,7 @@ All classes will take place in the Blue Lab.
 
 [Class 3](https://github.com/paljenczy/progtools2-2016-winter/wiki/Class-3): January 26th, 3:30 PM - 5:30 PM
 
-Class 4: January 29th, 3:30 PM - 5:30 PM
+[Class 4](https://github.com/paljenczy/progtools2-2016-winter/wiki/Class-4): January 29th, 3:30 PM - 5:30 PM
 
 Class 5: February 3rd, 3:30 PM - 5:30 PM
 
