@@ -8,7 +8,7 @@
   * 8-10 AM February 10th, FT 808
   * 8-10 AM February 16th, FT 908
 * after submitting the work, I will meet individually with all of you for approx. 5 minutes to discuss your code and give feedback. The date of this session will be determined later.
-* I encourage you to get help from your colleagues, **however, mindless copying of each other's work will result in an F grade**.
+* I encourage you to get help from your colleagues, **however, mindless copying of each other's work will result in an F grade for all parties involved**. Discuss how to solve problems, but don't copy-paste someone else's solution.
 
 # Part 1: Scraping NBA data with Python
 
