@@ -37,7 +37,7 @@ trying out functionality you are trying to implement. Always test with small
 examples that your function does what you want it to do (give sample inputs
 for which you know what the result should be).
 
-This is a figure that shows how the functions are used in each other.
+This is a figure that shows how the functions are used in each other. Greens are completely written for you, in reds you have to fill in the details.
 
 ![](https://github.com/paljenczy/progtools2-2016-winter/blob/master/code/final-project/function-dependence.png)
 
