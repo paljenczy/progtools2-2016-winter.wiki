@@ -26,7 +26,7 @@ and use them in each other.
 
 ## Functions to be written
 
-Download the skeleton file from [here]().
+Download the skeleton file from [here](https://github.com/paljenczy/progtools2-2016-winter/blob/master/code/final-project/download_data.py).
 Some parts of some functions are already written for you to show the logic.
 
 NOTE: if you try to run the supplied file as it is, you will run into errors.
@@ -202,7 +202,7 @@ or not completed at the moment.
 After testing that everything works:
 * get the list of players using `get_players`
 * Download a file containing game ids and home/away information for each game
-  from [here](). Put this into your data folder.
+  from [here](https://github.com/paljenczy/progtools2-2016-winter/blob/master/data/final-project/gameids_por_2015.csv). Put this into your data folder.
   Read in the game id file with Pandas's `read_csv` function to a data frame
 * using `parse_all_games` with the two inputs scrape all games to a data frame
 * save the data frame to the data folder using `.to_csv`
@@ -210,7 +210,7 @@ After testing that everything works:
 
 # Part 2: Analysis of shooting from distances
 
-Consider the file `data_analysis.py`, download it from [here]().
+Consider the file `data_analysis.py`, download it from [here](https://github.com/paljenczy/progtools2-2016-winter/blob/master/code/final-project/analyze_shooting_data.py).
 
 1. Read in the data you have collected (all_games_por_2015.csv) with `pandas` to a data frame.
   * select rows with non-missing distance variable and make a copy of the
